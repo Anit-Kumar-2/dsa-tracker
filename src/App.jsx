@@ -16,7 +16,7 @@ const NEXT_STATUS = {
 export default function App() {
   const [problems, setProblems ] = useState(() => {
     try{
-      const saved = localStorage.getItem("dsa-tracker-sheet");
+      const saved = localStorage.getItem("dsa-tracker-data");
       return saved? JSON.parse(saved) : starterProblems;
     }catch{
       return starterProblems;
@@ -37,7 +37,7 @@ export default function App() {
 
 
   useEffect(() => {
-    localStorage.setItem("dsa-tracker-sheet", JSON.stringify(problems));
+    localStorage.setItem("dsa-tracker-data", JSON.stringify(problems));
   }, [problems])
 
   useEffect(() => {
