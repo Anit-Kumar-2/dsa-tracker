@@ -26,7 +26,7 @@ export default function ProblemTable({problems, onCycleStatus, onEdit, onDelete}
             <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                     <thead>
-                        <tr className="border-b border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-[#182032]">
+                        <tr className="border-b border-slate-200 dark:border-slate-800 text-2.5xs font-semibold text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-[#182032]">
                             <th className="py-3 px-4">Status</th>
                             <th className="py-3 px-4">Problem</th>
                             <th className="py-3 px-4">Topic</th>
@@ -36,18 +36,18 @@ export default function ProblemTable({problems, onCycleStatus, onEdit, onDelete}
                         </tr>
                     </thead>
 
-                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800/80 text-sm">
+                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800/80 text-2sm">
                         {problems.map((problem) => (
                             <tr key={problem.id} className="hover:bg-slate-50 dark:hover:bg-[#182032]/60 transition-colors">
                                 <td className="py-2.5 px-4 whitespace-nowrap">
                                     <button onClick={() => onCycleStatus(problem.id)} 
                                         title="Click to change status"
-                                        className={`px-2.5 py-0.5 rounded-full text-xs font-medium cursor-pointer transition-colors ${STATUS_STYLES[problem.status]}`}>
+                                        className={`px-2.5 py-0.5 rounded-full text-2xs font-medium cursor-pointer transition-colors ${STATUS_STYLES[problem.status]}`}>
                                             {problem.status}
                                     </button> 
                                 </td>
 
-                                <td className="py-2.5 px-4 font-medium whitespace-nowrap">
+                                <td className="py-2.5 px-4 font-medium whitespace-nowrap ">
                                     <a href={problem.url}
                                         target="_blank"
                                         rel="noreferrer"
@@ -57,18 +57,18 @@ export default function ProblemTable({problems, onCycleStatus, onEdit, onDelete}
                                 </td>
 
                                 <td className="py-2.5 px-4 whitespace-nowrap">
-                                    <span className="px-2.5 py-0.5 rounded-md text-xs bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 dark:border-slate-700/80 border-slate-200">
+                                    <span className="px-2.5 py-0.5 rounded-md text-2xs bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 dark:border-slate-700/80 border-slate-200">
                                         {problem.topic}
                                     </span>
                                 </td>
 
                                 <td className="py-2.5 px-4 font-medium whitespace-nowrap">
-                                    <span className={`px-2.5 py-0.5 rounded-full text-xs font-medium border ${DIFFICULTY_STYLES[problem.difficulty]}`}>
+                                    <span className={`px-2.5 py-0.5 rounded-full text-2xs font-medium border ${DIFFICULTY_STYLES[problem.difficulty]}`}>
                                         {problem.difficulty}
                                     </span>
                                 </td>
 
-                                <td title={problem.notes} className="py-2.5 px-4 text-slate-500 dark:text-slate-400 max-w-xs truncate">
+                                <td title={problem.notes} className="py-2.5 px-4 text-slate-500 dark:text-slate-400 max-w-lg truncate">
                                     {problem.notes || "—"}
                                 </td>
 
@@ -76,13 +76,13 @@ export default function ProblemTable({problems, onCycleStatus, onEdit, onDelete}
                                     <button onClick={() => onEdit(problem)}
                                         title="Edit problem"
                                         className="mr-3 text-slate-400 hover:text-sky-500 dark:hover:text-sky-400 cursor-pointer">
-                                        <Pencil size={16} />
+                                        <Pencil size={18} />
                                     </button>
 
                                     <button onClick={() => onDelete(problem.id)}
                                         title="Delete problem"
                                         className="text-xs text-rose-500 hover:text-rose-600 dark:text-rose-400 dark:hover:text-rose-300 cursor-pointer">
-                                        <Trash2 size={16} />
+                                        <Trash2 size={18} />
                                     </button>
                                 </td>
                             </tr>
@@ -91,7 +91,7 @@ export default function ProblemTable({problems, onCycleStatus, onEdit, onDelete}
                 </table>
             </div>
 
-            <div className="px-4 py-2.5 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
+            <div className="px-4 py-2.5 border-t border-slate-200 dark:border-slate-800 text-1.4xs text-slate-500 dark:text-slate-400">
                 Showing {problems.length} {problems.length===1 ? "problem" : "problems"}
             </div>
         </div>

@@ -15,7 +15,7 @@ function StatsRow({problems}){
     return(
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="bg-white dark:bg-[#131926] border border-slate-200 dark:border-slate-800 rounded-xl p-4">
-                <p className="text-xs text-slate-500 dark:text-slate-400">Overall Progress</p>
+                <p className="text-2xs text-slate-500 dark:text-slate-400">Overall Progress</p>
 
                 <div className="flex items-baseline gap-2 mt-1.5">
                     <span className="text-2xl font-bold">{overall.solved} / {overall.total}</span>
@@ -30,19 +30,19 @@ function StatsRow({problems}){
             </div>
 
             <div className="bg-white dark:bg-[#131926] border border-slate-200 dark:border-slate-800 rounded-xl p-4">
-                <p className="text-xs text-slate-500 dark:text-slate-400">Easy</p>
+                <p className="text-2xs text-slate-500 dark:text-slate-400">Easy</p>
                 <p className="text-2xl font-bold text-emerald-500 dark:text-emerald-400 mt-1.5">{easy.solved} / {easy.total}</p>
                 <p className="text-xs text-emerald-600 dark:text-emerald-400/80 mt-2"> {easy.percent}% completed</p>
             </div>
 
             <div className="bg-white dark:bg-[#131926] border border-slate-200 dark:border-slate-800 rounded-xl p-4">
-                <p className="text-xs text-slate-500 dark:text-slate-400">Medium</p>
+                <p className="text-2xs text-slate-500 dark:text-slate-400">Medium</p>
                 <p className="text-2xl font-bold text-amber-500 dark:text-amber-400 mt-1.5">{medium.solved} / {medium.total}</p>
                 <p className="text-xs text-amber-600 dark:text-amber-400/80 mt-2"> {medium.percent}% completed</p>
             </div>
 
             <div className="bg-white dark:bg-[#131926] border border-slate-200 dark:border-slate-800 rounded-xl p-4">
-                <p className="text-xs text-slate-500 dark:text-slate-400">Hard</p>
+                <p className="text-2xs text-slate-500 dark:text-slate-400">Hard</p>
                 <p className="text-2xl font-bold text-rose-500 dark:text-rose-400 mt-1.5">{hard.solved} / {hard.total}</p>
                 <p className="text-xs text-rose-600 dark:text-rose-400/80 mt-2"> {hard.percent}% completed</p>
             </div>

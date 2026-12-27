@@ -16,7 +16,7 @@ const NEXT_STATUS = {
 export default function App() {
   const [problems, setProblems ] = useState(() => {
     try{
-      const saved = localStorage.getItem("dsa-tracker-problems");
+      const saved = localStorage.getItem("dsa-tracker-sheet");
       return saved? JSON.parse(saved) : starterProblems;
     }catch{
       return starterProblems;
@@ -37,7 +37,7 @@ export default function App() {
 
 
   useEffect(() => {
-    localStorage.setItem("dsa-tracker-problems", JSON.stringify(problems));
+    localStorage.setItem("dsa-tracker-sheet", JSON.stringify(problems));
   }, [problems])
 
   useEffect(() => {
@@ -146,11 +146,11 @@ export default function App() {
   return (
     <div className='min-h-screen bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-white'>
       <header className='border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 py-4'>
-        <div className='max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4'>
-          <h1 className='text-xl font-bold text-sky-500 dark:text-sky-400'> DSA Tracker </h1>
+        <div className='max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-4'>
+          <h1 className='text-3xl font-bold text-sky-500 dark:text-sky-400'> DSA Tracker </h1>
 
           <div className='flex flex-wrap items-center gap-2'>
-            <label className='flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer'>
+            <label className='flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer'>
               <Upload size={15} />
               Import
               <input type='file'
@@ -161,20 +161,20 @@ export default function App() {
             </label>
 
             <button onClick={handleExport}
-              className='flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer'
+              className='flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer'
               >
               <Download size={15} />
               Export
             </button>
 
             <button onClick={handleOpenAdd}
-              className='flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-sky-500 hover:bg-sky-600 text-white cursor-pointer'>
+              className='flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium bg-sky-500 hover:bg-sky-600 text-white cursor-pointer'>
                 <Plus size={15} />
                 Add Problem
               </button>
 
             <button onClick={() => setTheme((prev) => (prev === "dark" ? "light" : "dark"))}
-              className='px-3 py-1.5 rounded-lg text-xs font-medium cursor-pointer bg-slate-200 text-slate-800 hover:bg-slate-300 dark:bg-slate-800 dark:text-amber-400 dark:hover:bg-slate-700'>
+              className='px-3 py-2 rounded-lg text-sm font-medium cursor-pointer bg-slate-200 text-slate-800 hover:bg-slate-300 dark:bg-slate-800 dark:text-amber-400 dark:hover:bg-slate-700'>
               {theme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode"}
             </button>
           </div>
@@ -182,7 +182,7 @@ export default function App() {
         </div>
       </header>
 
-      <main className='max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col gap-6'>
+      <main className='max-w-[1440px] mx-auto px-4 sm:px-6 py-6 flex flex-col gap-6'>
         <StatsRow problems={problems} />
 
         <FilterBar
