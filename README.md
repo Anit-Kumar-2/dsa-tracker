@@ -2,7 +2,7 @@
 
 A personal Data Structures & Algorithms practice and revision tracker built with React, Vite, and Tailwind CSS.
 
-**Live Demo:** https://anit-kumar-16.github.io/dsa-tracker/
+**Live Demo:** https://anit-kumar-2.github.io/dsa-tracker/
 
 ## Features
 
@@ -24,7 +24,7 @@ A personal Data Structures & Algorithms practice and revision tracker built with
 ## Run Locally
 
 ```bash
-git clone [https://github.com/Anit-Kumar-16/dsa-tracker.git](https://github.com/Anit-Kumar-16/dsa-tracker.git)
+git clone [https://github.com/Anit-Kumar-2/dsa-tracker.git](https://github.com/Anit-Kumar-2/dsa-tracker.git)
 cd dsa-tracker
 npm install
 npm run dev
